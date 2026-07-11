@@ -1,0 +1,57 @@
+MINOLI BHAGYA
+Web Developer — Custom WordPress Development
+Sri Lanka (open to international relocation)
+
+Email: minoli.bhagya@example.com
+LinkedIn: /in/minoli-bhagya
+GitHub: /minoli-bhagya
+
+------------------------------------------------------------
+PROFILE
+------------------------------------------------------------
+Web Developer with over one year of professional experience
+developing custom WordPress websites from scratch. Focused on
+converting UI designs into responsive websites while ensuring
+performance, accessibility and cross-browser compatibility.
+Currently seeking international opportunities to contribute to
+modern web projects and continue growing as a developer.
+
+------------------------------------------------------------
+SKILLS
+------------------------------------------------------------
+Frontend : HTML5, CSS3, JavaScript, Bootstrap
+WordPress: Custom Theme Development, CMS Customization,
+           Responsive Design
+Backend  : PHP
+Design   : Figma, Photoshop (Basic), Illustrator (Basic)
+Tools    : VS Code, Git
+Soft     : Communication, Problem Solving, Teamwork,
+           Time Management
+
+------------------------------------------------------------
+EXPERIENCE
+------------------------------------------------------------
+Web Developer — Ignite Media Vision (PVT) Ltd.
+Sep 2024 – Jun 2026
+- Developed responsive websites from provided UI designs.
+- Built custom WordPress themes using HTML, CSS, JavaScript
+  and PHP.
+- Customized websites according to client requirements.
+- Managed website content and media.
+- Maintained websites, fixed bugs and optimized performance.
+- Ensured responsiveness and cross-browser compatibility.
+
+------------------------------------------------------------
+SERVICES
+------------------------------------------------------------
+- Custom WordPress Theme Development
+- Responsive Website Development
+- UI / Figma to Website Conversion
+- Website Maintenance & Bug Fixing
+- Performance Optimization
+
+------------------------------------------------------------
+EDUCATION
+------------------------------------------------------------
+BSc in Computer Science
+University of Ruhuna, Sri Lanka
